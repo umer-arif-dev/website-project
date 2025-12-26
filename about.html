@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="about.css">
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+    <div class="container">
+        <header class="header">
+            <p><a href="index.html">AstroShip</a></p>
+
+            <div class="nav-bar">
+                <ul class="unorder-list">
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="buttons">
+                <button class="login">Login</button>
+                <button class="signup">Signup</button>
+            </div>
+
+            <div class="ham-burger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <div class="mobile-menu">
+                <ul>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <script>
+            const hamburger = document.querySelector('.ham-burger');
+            const mobileMenu = document.querySelector('.mobile-menu');
+
+            hamburger.addEventListener('click', () => {
+                mobileMenu.classList.toggle('active');
+            });
+        </script>
+
+
+        <div class="about-h">
+            <h3>About</h3>
+            <h4>We are a small passionate team.
+
+            </h4>
+        </div>
+
+
+        <div class="main-container">
+            <div class="Astro">
+                <h3>Empowering the world with Astro.
+                </h3>
+                <p>We're a multi-cultural team from around the world! We come from diverse backgrounds, bringing
+                    different personalities, experiences and skills to the job. This is what makes our team so special
+                </p>
+            </div>
+            <div class="parent-img-grid">
+                <div class="parent-img">
+
+                    <img src="/images/m.jpg" alt="model">
+                    <h3>Janette Lynch
+                    </h3>
+                    <h4>Senior director</h4>
+
+
+                </div>
+                <div class="parent-img">
+
+                    <img src="/images/m2.jpeg" alt="model">
+                    <h3>Marcell Ziemann
+
+                    </h3>
+                    <h4>Principal Strategist
+                    </h4>
+
+
+                </div>
+                <div class="parent-img">
+
+                    <img src="/images/m2.jpeg" alt="model">
+                    <h3>Principal Strategist
+
+                    </h3>
+                    <h4>Marketing Engineer
+                    </h4>
+
+
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <h3>Copyright © 2025 Astroship. All rights reserved.
+
+            </h3>
+            <h6>Made by Web3Templates</h6>
+        </footer>
+    </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,326 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.2rem;
+}
+
+.unorder-list {
+  display: flex;
+  list-style: none;
+  gap: 4rem;
+  font-size: 1.2rem;
+}
+
+.unorder-list select {
+  border: none;
+  background-color: white;
+  font-size: 1.2rem;
+  width: 6rem;
+}
+.ship {
+  font-weight: bold;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.login {
+  border: none;
+  color: black;
+  font-size: 1.2rem;
+  background-color: white;
+}
+
+.signup {
+  color: white;
+  background-color: black;
+  padding: 0.8rem 1.4rem;
+  font-size: 1rem;
+  border-radius: 5px;
+}
+
+@media (max-width: 1512px) {
+  .header {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 1022px) {
+  .nav-bar {
+    display: none;
+  }
+
+  .buttons {
+    display: none;
+  }
+}
+@media (min-width: 1021px) {
+  .ham-burger {
+    display: none;
+    font-size: 4rem;
+    margin-top: 2.2rem;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9rem;
+  }
+  .header p {
+    font-size: 2rem;
+  }
+  .ship {
+    font-size: 2.2rem;
+    margin-top: 2rem;
+  }
+}
+
+/* General Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  position: relative;
+  background-color: #fff;
+}
+
+/* Navigation */
+.nav-bar .unorder-list {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Hamburger */
+.ham-burger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+  text-align: center;
+  transition: max-height 0.3s ease;
+  overflow: hidden;
+  max-height: 0;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.mobile-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-menu ul li {
+  margin: 1rem 0;
+}
+
+.mobile-menu ul li a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: black;
+}
+
+.mobile-menu.active {
+  display: block;
+  max-height: 500px; 
+}
+
+@media (max-width: 1022px) {
+  .nav-bar,
+  .buttons {
+    display: none;
+  }
+
+  .ham-burger {
+    display: block;
+  }
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.blog-h {
+  text-align: center;
+  margin-top: 5rem;
+  font-size: 3rem;
+}
+.blog-h p {
+  font-size: 1.3rem;
+  padding-top: 1rem;
+}
+
+.img-parent {
+  display: flex;
+
+  gap: 2rem;
+  margin-top: 5rem;
+}
+
+.course {
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  justify-content: center;
+}
+
+.course h3 {
+  color: blue;
+  font-size: 18px;
+}
+.course h1 {
+  font-size: 2.4rem;
+  padding-top: 1rem;
+  font-size: 2.4rem;
+}
+
+.course p {
+  color: #b8bec7;
+  font-size: 1rem;
+  padding-top: 1rem;
+}
+
+.tutorial {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.tutorial h3 {
+  color: blue;
+  font-size: 18px;
+}
+
+.tutorial h1 {
+  font-size: 2.4rem;
+  padding-top: 1rem;
+  font-size: 2.4rem;
+}
+
+.type {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.type h3 {
+  color: blue;
+  font-size: 18px;
+}
+.type h1 {
+  font-size: 2.4rem;
+  padding-top: 1rem;
+  font-size: 2.4rem;
+}
+
+.type p {
+  color: #b8bec7;
+  font-size: 1rem;
+  padding-top: 1rem;
+  /* width: 80%; */
+}
+
+.master {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.master h3 {
+  color: blue;
+  font-size: 18px;
+}
+.master h1 {
+  font-size: 2.4rem;
+  padding-top: 1rem;
+  font-size: 2.4rem;
+}
+
+.master p {
+  color: #b8bec7;
+  font-size: 1rem;
+  padding-top: 1rem;
+}
+
+@media (max-width: 1217px) {
+  .img-parent {
+    margin-left: 2rem;
+  }
+}
+
+@media (max-width: 960px) {
+  .master,
+  .tutorial,
+  .type,
+  .course {
+    padding: 0rem;
+  }
+}
+
+@media (max-width: 805px) {
+  .img-parent {
+    display: flex;
+    flex-direction: column;
+  }
+  .img-parent img {
+    width: 100%;
+    padding-right: 2rem;
+  }
+}
+@media (max-width: 604px) {
+  .tutorial {
+  }
+}
+
+@media (max-width: 571px) {
+  .tutorial {
+    width: 100%;
+  }
+}
+
+.footer {
+  text-align: center;
+  color: #96a2b3;
+  padding-bottom: 4rem;
+  padding-top: 6rem;
+}
+.footer h3 {
+  font-size: 16px;
+  padding-bottom: 1rem;
+}
+.footer h6 {
+  font-size: 15px;
+}

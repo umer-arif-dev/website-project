@@ -1,0 +1,314 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.2rem;
+}
+
+.unorder-list {
+  display: flex;
+  list-style: none;
+  gap: 4rem;
+  font-size: 1.2rem;
+}
+
+.unorder-list select {
+  border: none;
+  background-color: white;
+  font-size: 1.2rem;
+  width: 6rem;
+}
+.ship {
+  font-weight: bold;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.login {
+  border: none;
+  color: black;
+  font-size: 1.2rem;
+  background-color: white;
+}
+
+.signup {
+  color: white;
+  background-color: black;
+  padding: 0.8rem 1.4rem;
+  font-size: 1rem;
+  border-radius: 5px;
+}
+
+@media (max-width: 1512px) {
+  .header {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 1022px) {
+  .nav-bar {
+    display: none;
+  }
+
+  .buttons {
+    display: none;
+  }
+}
+@media (min-width: 1021px) {
+  .ham-burger {
+    display: none;
+    font-size: 4rem;
+    margin-top: 2.2rem;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9rem;
+  }
+  .header p {
+    font-size: 2rem;
+  }
+  .ship {
+    font-size: 2.2rem;
+    margin-top: 2rem;
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  position: relative;
+  background-color: #fff;
+}
+
+.nav-bar .unorder-list {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.ham-burger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+  text-align: center;
+  transition: max-height 0.3s ease;
+  overflow: hidden;
+  max-height: 0;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.mobile-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-menu ul li {
+  margin: 1rem 0;
+}
+
+.mobile-menu ul li a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: black;
+}
+
+.mobile-menu.active {
+  display: block;
+  max-height: 500px; 
+}
+
+@media (max-width: 1022px) {
+  .nav-bar,
+  .buttons {
+    display: none;
+  }
+
+  .ham-burger {
+    display: block;
+  }
+}
+
+.about-h {
+  text-align: center;
+  margin-top: 6rem;
+}
+.about-h h3 {
+  font-size: 3rem;
+  padding-bottom: 1rem;
+}
+
+.about-h h4 {
+  font-size: 1.3rem;
+  color: #57657a;
+}
+
+.Astro {
+  margin-top: 6rem;
+  margin-left: 1.6rem;
+}
+.Astro h3 {
+  font-size: 2.2rem;
+  padding-bottom: 2rem;
+}
+.Astro p {
+  font-size: 1.2rem;
+}
+.parent-img {
+  width: 100%;
+}
+
+.parent-img-grid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.parent-img img {
+  height: 350px;
+  width: 350px;
+  object-fit: cover;
+  object-position: center;
+}
+.parent-img h3 {
+  text-align: center;
+  padding-top: 1rem;
+  font-size: 18px;
+}
+
+.parent-img h4 {
+  font-size: 14px;
+  text-align: center;
+  padding-top: 1rem;
+  color: #57657a;
+}
+
+.footer {
+  text-align: center;
+  color: #96a2b3;
+  padding-bottom: 4rem;
+  padding-top: 6rem;
+}
+.footer h3 {
+  font-size: 16px;
+  padding-bottom: 1rem;
+}
+.footer h6 {
+  font-size: 15px;
+}
+.main-container {
+  padding: 2rem;
+}
+@media (max-width: 1156px) {
+  .parent-img img {
+    width: 100%;
+  }
+}
+
+@media (max-width: 898px) {
+  .parent-img-grid {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  .parent-img img {
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    height: 120vh;
+  }
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+@media (max-width: 610px) {
+  .parent-img img {
+    width: 100%;
+    height: 50vh;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: white;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.mobile-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-menu ul li {
+  margin: 1rem 0;
+}
+
+.mobile-menu ul li a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: black;
+}
+
+.ham-burger {
+  cursor: pointer;
+  display: none;
+}
+
+@media (max-width: 1022px) {
+  .nav-bar,
+  .buttons {
+    display: none;
+  }
+  .ham-burger {
+    display: block;
+  }
+}

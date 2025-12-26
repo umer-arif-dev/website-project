@@ -1,0 +1,166 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1500px;
+  margin: auto;
+  width: 100%;
+}
+
+.hero-section {
+  display: flex;
+  gap: 4rem;
+  margin-top: 10rem;
+  margin: 1rem;
+}
+
+.side-bar {
+  display: flex;
+  flex-direction: column;
+  margin-top: 3rem;
+  width: 51%;
+}
+
+.side-bar h4 {
+  font-size: 5.8rem;
+  color: #000000;
+  margin-bottom: 2rem;
+  line-height: 6rem;
+}
+
+.side-bar p {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  line-height: 1.9rem;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.download {
+  padding: 0.7rem 1.4rem;
+  background-color: #000000;
+  font-size: 1rem;
+  color: white;
+  display: flex;
+  gap: 0.7rem;
+}
+.fa,
+.fa-cloud-download,
+.fa-brands,
+.fa-github {
+  font-size: 1rem;
+}
+
+.git-up {
+  padding: 0.7rem 1.4rem;
+  font-size: 1rem;
+  background-color: #fff;
+  display: flex;
+  gap: 0.7rem;
+}
+
+@media (max-width: 1192px) {
+  .img-robot img {
+    display: none;
+  }
+  .side-bar {
+    width: 100%;
+  }
+  .side-bar p {
+    width: 70%;
+  }
+}
+
+@media (max-width: 745px) {
+  .btn {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .hero-section {
+    gap: 0rem;
+  }
+  .side-bar p {
+    width: 93%;
+  }
+  .download,
+  .git-up {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 597px) {
+  .side-bar {
+    width: 100%;
+  }
+  .side-bar h4 {
+    font-size: 3rem;
+    color: #000000;
+    margin-bottom: 2rem;
+    line-height: 3rem;
+  }
+}
+
+
+
+.feature-grid{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem;
+  /* flex-wrap: wrap ; */
+  
+}
+.feature-card {
+  display: flex;
+  gap: 1.3rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.icons-p {
+  width: 60%;
+}
+
+.icons-p h3 {
+  font-size: 23px;
+}
+
+.icons-p p {
+  font-size: 19px;
+  color: #8190a5;
+  margin-top: 1rem;
+  line-height: 1.5rem;
+}
+
+.icons-small .fa-calendar {
+  border: 1px solid black;
+  border-radius: 100%;
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  padding: 10px 22px 10px 9px;
+  font-size: 1rem;
+}
+
+@media(max-width:853px){
+  .feature-grid{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 5rem;
+  }
+  .icons-p{
+    width: 80%;
+
+  }
+}
+

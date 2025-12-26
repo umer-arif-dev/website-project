@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="blog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <div class="container">
+        <header class="header">
+            <p><a href="index.html">AstroShip</a></p>
+
+            <div class="nav-bar">
+                <ul class="unorder-list">
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="buttons">
+                <button class="login">Login</button>
+                <button class="signup">Signup</button>
+            </div>
+
+            <div class="ham-burger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <div class="mobile-menu">
+                <ul>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <script>
+            const hamburger = document.querySelector('.ham-burger');
+            const mobileMenu = document.querySelector('.mobile-menu');
+
+            hamburger.addEventListener('click', () => {
+                mobileMenu.classList.toggle('active');
+            });
+        </script>
+
+
+        
+        <div class="blog-h">
+            <h3> Our Blog</h3>
+            <p>We write about building startups and thoughts going on our mind.
+
+            </p>
+        </div>
+
+
+
+        <div class="img-parent">
+            <div>
+                <img src="/images/moon.jpeg" alt="moon">
+            </div>
+
+
+            <div class="course">
+                <h3 class="courses">Courses</h3>
+                <h1 class="courses-h">Introduction to esential Data structure and algorithms</h1>
+                <p>Marcell Ziemann . Wed Nov 09 2022</p>
+            </div>
+        </div>
+
+
+
+
+
+        <div class="img-parent">
+            <div>
+                <img src="/images/java.jpeg" alt="moon">
+            </div>
+
+
+            <div class="tutorial">
+                <h3>Courses</h3>
+                <h1>The complete guide to full Stack development</h1>
+                <p>Marcell Ziemann . Wed Nov 09 2022</p>
+            </div>
+        </div>
+
+
+
+
+        <div class="img-parent">
+            <div>
+                <img src="/images/tech.jpeg" alt="moon">
+            </div>
+
+
+            <div class="master">
+                <h3>Tutorials</h3>
+                <h1>How to become master friend</h1>
+                <p>Marcell Ziemann . Wed Nov 09 2022</p>
+            </div>
+
+        </div>
+
+
+
+
+        <div class="img-parent">
+            <div>
+                <img src="/images/moon.jpeg" alt="moon">
+            </div>
+
+
+            <div class="type">
+                <h3>Tutorials</h3>
+                <h1>Typography and Example post</h1>
+                <p>Marcell Ziemann . Wed Nov 09 2022</p>
+            </div>
+
+        </div>
+
+
+
+        <footer class="footer">
+            <h3>Copyright © 2025 Astroship. All rights reserved.
+
+            </h3>
+            <h6>Made by Web3Templates</h6>
+        </footer>
+
+
+
+    </div>
+</body>
+
+</html>

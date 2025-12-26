@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/brands.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+
+
+<body>
+
+    <div class="container">
+        <header class="header">
+            <p><a href="index.html">AstroShip</a></p>
+
+            <div class="nav-bar">
+                <ul class="unorder-list">
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="buttons">
+                <button class="login">Login</button>
+                <button class="signup">Signup</button>
+            </div>
+
+            <div class="ham-burger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <div class="mobile-menu">
+                <ul>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <script>
+            const hamburger = document.querySelector('.ham-burger');
+            const mobileMenu = document.querySelector('.mobile-menu');
+
+            hamburger.addEventListener('click', () => {
+                mobileMenu.classList.toggle('active');
+            });
+        </script>
+
+
+
+        <div class="hero-section">
+            <div class="side-bar">
+                <h4>Marketing website done with Astro
+                </h4>
+                <p>Astroship is a starter template for startups, marketing websites & landing pages. Built with
+                    Astro.build
+                    and TailwindCSS. You can quickly create any website with this starter.</p>
+                <div class="btn">
+
+
+                    <button class="download"><i class="fa fa-cloud-download" aria-hidden="true"></i>Download for free
+                    </button>
+
+
+                    <button class=" git-up"> <i class="fa-brands fa-github"></i>Github Repo</button>
+                </div>
+            </div>
+
+            <div class="img-robot">
+                <img src="/images/robot.jpg" alt="robot">
+            </div>
+        </div>
+
+
+        <section class="main">
+            <h1>Everything you need to start a website
+            </h1>
+            <p>Astro comes batteries included. It takes the best parts of state-of-the-art tools and adds its own
+                innovations.
+
+            </p>
+
+
+            <div class="feature-grid">
+
+
+                <div class="feature-card">
+                    <div class="icons-small">
+                        <i class="fa-solid fa-calendar"></i>
+                    </div>
+                    <div class="icons-p">
+                        <h3>Build Your own Framework</h3>
+                        <p>Build your site using React, Svelte, Vue, Preact, web components, or just plain ol' HTML +
+                            JavaScript.</p>
+                    </div>
+                </div>
+
+
+                <div class="feature-card">
+                    <div class="icons-small">
+                        <i class="fa-solid fa-calendar"></i>
+                    </div>
+                    <div class="icons-p">
+                        <h3>
+                            100% Static HTML, No JS
+
+                        </h3>
+                        <p>Build your site using React, Svelte, Vue, Preact, web components, or just plain ol' HTML +
+                            JavaScript.
+
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="feature-card">
+                    <div class="icons-small">
+                        <i class="fa-solid fa-calendar"></i>
+                    </div>
+                    <div class="icons-p">
+                        <h3>On-Demand Components
+                        </h3>
+                        <p>Need some JS? Astro can automatically hydrate interactive components when they become visible
+                            on
+                            the page.
+
+                        </p>
+                    </div>
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+
+            <div class="feature-grid">
+
+
+                <div class="feature-card">
+                    <div class="icons-small">
+                        <i class="fa-solid fa-calendar"></i>
+                    </div>
+                    <div class="icons-p">
+                        <h3>Build Your own Framework</h3>
+                        <p>Build your site using React, Svelte, Vue, Preact, web components, or just plain ol' HTML +
+                            JavaScript.</p>
+                    </div>
+                </div>
+
+
+                <div class="feature-card">
+                    <div class="icons-small">
+                        <i class="fa-solid fa-calendar"></i>
+                    </div>
+                    <div class="icons-p">
+                        <h3>
+                            100% Static HTML, No JS
+
+                        </h3>
+                        <p>Build your site using React, Svelte, Vue, Preact, web components, or just plain ol' HTML +
+                            JavaScript.
+
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="feature-card">
+                    <div class="icons-small">
+                        <i class="fa-solid fa-calendar"></i>
+                    </div>
+                    <div class="icons-p">
+                        <h3>On-Demand Components
+                        </h3>
+                        <p>Need some JS? Astro can automatically hydrate interactive components when they become visible
+                            on
+                            the page.
+
+                        </p>
+                    </div>
+                </div>
+
+
+            </div>
+
+
+
+
+        </section>
+
+
+
+
+
+
+
+        <div class="icon-img-parent">
+            <div class="icon-p">
+                <p>Works with your technologies
+                </p>
+            </div>
+
+
+            <div class="img">
+                <img src="/images/images.png" alt="react">
+                <img src="/images/images.png" alt="react">
+                <img src="/images/images.png" alt="react">
+                <img src="/images/images.png" alt="react">
+                <img src="/images/images.png" alt="react">
+
+
+            </div>
+
+        </div>
+
+
+
+
+        <div class="box">
+            <h1>Build faster websites.
+            </h1>
+
+            <p>Pull content from anywhere and serve it fast with Astro's next-gen island architecture.
+
+            </p>
+
+            <button>Get started</button>
+        </div>
+
+
+
+        <footer class="footer">
+            <h3>Copyright © 2025 Astroship. All rights reserved.
+
+            </h3>
+            <h6>Made by Web3Templates</h6>
+        </footer>
+
+
+    </div>
+
+
+</body>
+
+
+</html>
